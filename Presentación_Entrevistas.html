@@ -1,0 +1,237 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Presentación Urania - AgroRawson</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script src="https://unpkg.com/lucide@latest"></script>
+    <style>
+        body { font-family: 'Segoe UI', Roboto, Helvetica, Arial, sans-serif; }
+        .slide { display: none; animation: fadeIn 0.5s ease-in-out; }
+        .slide.active { display: flex; }
+        @keyframes fadeIn {
+            from { opacity: 0; transform: translateY(10px); }
+            to { opacity: 1; transform: translateY(0); }
+        }
+        /* Custom colors for Urania */
+        .bg-urania-dark { background-color: #0f172a; }
+        .text-urania-accent { color: #38bdf8; }
+        .border-urania-accent { border-color: #38bdf8; }
+    </style>
+</head>
+<body class="bg-gray-100 h-screen w-screen flex items-center justify-center overflow-hidden">
+
+    <!-- Presentation Container -->
+    <div class="relative w-full max-w-5xl h-[600px] bg-white rounded-2xl shadow-2xl overflow-hidden flex flex-col">
+        
+        <!-- Slide 1: Quiénes Somos -->
+        <div id="slide-1" class="slide active flex-col w-full h-full p-12 bg-urania-dark text-white relative">
+            <div class="absolute top-0 left-0 w-full h-2 bg-gradient-to-r from-blue-500 to-cyan-400"></div>
+            
+            <!-- Logo Space -->
+            <div class="flex-shrink-0 flex items-center gap-2 cursor-pointer" onclick="window.scrollTo(0,0)">
+                <img src="Urania_Web06.png" alt="Urania Logo" class="h-12 w-auto object-contain">
+            </div>                <!-- Menú Desktop -->
+
+            <div class="mt-4 flex flex-col justify-center">
+                <h2 class="text-5xl font-extrabold mb-4 leading-tight">
+                    Ciencia y Datos <br>
+                    <span class="text-urania-accent">al servicio de los negocios.</span>
+                </h2>
+                <p class="text-xl text-gray-300 max-w-2xl mb-12">
+                    Aplicamos el rigor científico y la tecnología moderna para resolver los cuellos de botella operativos de las empresas.
+                </p>
+
+                <!-- Team Photo Space -->
+                <div class="flex items-center space-x-6 mt-auto">
+                    <div class="w-50 h-40 rounded-xl bg-gray-700 border-2 border-gray-600 flex items-center justify-center overflow-hidden">
+                        <img src="IMG02.png" alt="Urania Logo" class="h-40 w-auto object-contain">
+                    </div>
+                    <div>
+                        <h3 class="text-2xl font-semibold">El Equipo</h3>
+                        <p class="text-gray-400">Matías, Franco y Julia</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Slide 2: Por qué estamos aquí -->
+        <div id="slide-2" class="slide flex-col justify-center w-full h-full p-12 bg-white text-gray-800 relative">
+            <div class="absolute top-0 left-0 w-full h-2 bg-gradient-to-r from-blue-500 to-cyan-400"></div>
+            
+            <div class="mb-10">
+                <h2 class="text-4xl font-bold text-gray-900">Nuestro objetivo hoy</h2>
+                <p class="text-xl text-gray-500 mt-2">No venimos a vender. Venimos a investigar y escuchar.</p>
+            </div>
+
+            <div class="grid grid-cols-3 gap-8">
+                <div class="flex flex-col items-center text-center p-6 bg-gray-50 rounded-xl border border-gray-100 shadow-sm">
+                    <div class="w-20 h-20 bg-blue-100 text-blue-600 rounded-full flex items-center justify-center mb-6">
+                        <i data-lucide="building-2" class="w-10 h-10"></i>
+                    </div>
+                    <h3 class="text-xl font-bold mb-3">Entender el día a día</h3>
+                    <p class="text-gray-600">Conocer cómo funciona AgroRawson desde adentro y cuáles son sus rutinas operativas.</p>
+                </div>
+
+                <div class="flex flex-col items-center text-center p-6 bg-gray-50 rounded-xl border border-gray-100 shadow-sm">
+                    <div class="w-20 h-20 bg-amber-100 text-amber-600 rounded-full flex items-center justify-center mb-6">
+                        <i data-lucide="search-x" class="w-10 h-10"></i>
+                    </div>
+                    <h3 class="text-xl font-bold mb-3">Identificar obstáculos</h3>
+                    <p class="text-gray-600">Detectar cuellos de botella, tareas repetitivas y problemas con el flujo de información.</p>
+                </div>
+
+                <div class="flex flex-col items-center text-center p-6 bg-gray-50 rounded-xl border border-gray-100 shadow-sm">
+                    <div class="w-20 h-20 bg-green-100 text-green-600 rounded-full flex items-center justify-center mb-6">
+                        <i data-lucide="tractor" class="w-10 h-10"></i>
+                    </div>
+                    <h3 class="text-xl font-bold mb-3">Aprender del rubro</h3>
+                    <p class="text-gray-600">Nutrirnos de su experiencia específica en la distribución del sector agropecuario.</p>
+                </div>
+            </div>
+        </div>
+
+        <!-- Slide 3: El Caos Habitual -->
+        <div id="slide-3" class="slide flex-row w-full h-full p-12 pb-24 bg-white text-gray-800 relative">
+            <div class="absolute top-0 left-0 w-full h-2 bg-gradient-to-r from-red-500 to-orange-400"></div>
+            
+            <div class="w-2/5 flex flex-col justify-center pr-8">
+                <h2 class="text-4xl font-bold text-gray-900 mb-4">El "Caos Habitual"</h2>
+                <p class="text-xl text-gray-500 mb-10">Lo que vemos frecuentemente en empresas en crecimiento...</p>
+                
+                <div class="p-6 bg-red-50 border-l-4 border-red-500 rounded-r-xl shadow-sm">
+                    <p class="text-2xl font-bold text-gray-800 leading-tight">¿Les suena familiar en algún área?</p>
+                </div>
+            </div>
+
+            <div class="w-3/5 flex items-center justify-center">
+                <div class="relative w-full max-w-md aspect-square bg-gray-50 rounded-2xl border-2 border-dashed border-gray-300 p-4 flex items-center justify-center">
+                    
+                    <div class="absolute top-1/2 left-1/2 transform -translate-x-1/2 -translate-y-1/2 w-28 h-28 bg-red-100 rounded-full flex items-center justify-center border-4 border-red-300 z-10 shadow-lg">
+                        <div class="text-center">
+                            <i data-lucide="alert-triangle" class="w-8 h-8 text-red-500 mx-auto mb-1"></i>
+                            <span class="font-bold text-red-700 text-xs leading-tight block">Datos<br>Fragmentados</span>
+                        </div>
+                    </div>
+
+                    <div class="absolute top-8 left-8 flex flex-col items-center">
+                        <div class="w-14 h-14 bg-white shadow-md rounded-lg flex items-center justify-center border border-gray-200">
+                            <i data-lucide="file-spreadsheet" class="w-7 h-7 text-green-600"></i>
+                        </div>
+                        <span class="mt-2 text-sm font-semibold text-gray-600">Ventas (Excel)</span>
+                        <div class="text-xs text-red-500 font-bold mt-1">Carga Manual</div>
+                    </div>
+
+                    <div class="absolute bottom-8 left-8 flex flex-col items-center">
+                        <div class="w-14 h-14 bg-white shadow-md rounded-lg flex items-center justify-center border border-gray-200">
+                            <i data-lucide="smartphone" class="w-7 h-7 text-emerald-500"></i>
+                        </div>
+                        <span class="mt-2 text-sm font-semibold text-gray-600">Repartidores</span>
+                        <div class="text-xs text-red-500 font-bold mt-1">Mensajes perdidos</div>
+                    </div>
+
+                    <div class="absolute top-8 right-8 flex flex-col items-center">
+                        <div class="w-14 h-14 bg-white shadow-md rounded-lg flex items-center justify-center border border-gray-200">
+                            <i data-lucide="package" class="w-7 h-7 text-amber-600"></i>
+                        </div>
+                        <span class="mt-2 text-sm font-semibold text-gray-600">Depósito</span>
+                        <div class="text-xs text-red-500 font-bold mt-1">Stock desfasado</div>
+                    </div>
+
+                    <div class="absolute bottom-8 right-8 flex flex-col items-center">
+                        <div class="w-14 h-14 bg-white shadow-md rounded-lg flex items-center justify-center border border-gray-200">
+                            <i data-lucide="calculator" class="w-7 h-7 text-blue-600"></i>
+                        </div>
+                        <span class="mt-2 text-sm font-semibold text-gray-600">Administración</span>
+                        <div class="text-xs text-red-500 font-bold mt-1">Doble trabajo</div>
+                    </div>
+
+                    <svg class="absolute inset-0 w-full h-full pointer-events-none" style="z-index: 0;">
+                        <line x1="30%" y1="32%" x2="38%" y2="40%" stroke="#ef4444" stroke-width="2" stroke-dasharray="5,5" />
+                        <line x1="30%" y1="68%" x2="38%" y2="60%" stroke="#ef4444" stroke-width="2" stroke-dasharray="5,5" />
+                        <line x1="70%" y1="32%" x2="62%" y2="40%" stroke="#ef4444" stroke-width="2" stroke-dasharray="5,5" />
+                        <line x1="70%" y1="68%" x2="62%" y2="60%" stroke="#ef4444" stroke-width="2" stroke-dasharray="5,5" />
+                    </svg>
+                </div>
+            </div>
+        </div>
+
+        <!-- Navigation Controls -->
+        <div class="absolute bottom-0 left-0 w-full p-4 flex justify-between items-center bg-gray-50 border-t border-gray-200">
+            <div class="text-sm font-semibold text-gray-400">
+                <span id="slide-indicator">1 / 3</span>
+            </div>
+            <div class="flex space-x-2">
+                <button onclick="prevSlide()" class="p-2 bg-white border border-gray-300 rounded hover:bg-gray-100 transition shadow-sm text-gray-600 disabled:opacity-50" id="btn-prev" disabled>
+                    <i data-lucide="chevron-left" class="w-5 h-5"></i>
+                </button>
+                <button onclick="nextSlide()" class="p-2 bg-urania-dark text-white rounded hover:bg-blue-900 transition shadow-sm" id="btn-next">
+                    <i data-lucide="chevron-right" class="w-5 h-5"></i>
+                </button>
+            </div>
+        </div>
+
+    </div>
+
+    <script>
+        // Initialize Lucide Icons
+        lucide.createIcons();
+
+        // Slide Navigation Logic
+        let currentSlide = 1;
+        const totalSlides = 3;
+
+        function updateUI() {
+            // Hide all slides
+            document.querySelectorAll('.slide').forEach(el => el.classList.remove('active'));
+            // Show current slide
+            document.getElementById(`slide-${currentSlide}`).classList.add('active');
+            
+            // Update indicator
+            document.getElementById('slide-indicator').innerText = `${currentSlide} / ${totalSlides}`;
+            
+            // Update buttons
+            document.getElementById('btn-prev').disabled = currentSlide === 1;
+            
+            const btnNext = document.getElementById('btn-next');
+            if (currentSlide === totalSlides) {
+                btnNext.innerHTML = '<i data-lucide="x" class="w-5 h-5"></i>';
+                btnNext.classList.remove('bg-urania-dark', 'hover:bg-blue-900');
+                btnNext.classList.add('bg-red-600', 'hover:bg-red-700');
+                btnNext.title = "Cerrar presentación";
+                lucide.createIcons();
+            } else {
+                btnNext.innerHTML = '<i data-lucide="chevron-right" class="w-5 h-5"></i>';
+                btnNext.classList.add('bg-urania-dark', 'hover:bg-blue-900');
+                btnNext.classList.remove('bg-red-600', 'hover:bg-red-700');
+                btnNext.title = "Siguiente diapositiva";
+                lucide.createIcons();
+            }
+        }
+
+        function nextSlide() {
+            if (currentSlide < totalSlides) {
+                currentSlide++;
+                updateUI();
+            } else {
+                // If on last slide, this is the visual cue to close the laptop!
+                alert("¡Momento de cerrar la pantalla y escuchar al cliente!");
+            }
+        }
+
+        function prevSlide() {
+            if (currentSlide > 1) {
+                currentSlide--;
+                updateUI();
+            }
+        }
+
+        // Keyboard navigation
+        document.addEventListener('keydown', (e) => {
+            if (e.key === 'ArrowRight') nextSlide();
+            if (e.key === 'ArrowLeft') prevSlide();
+        });
+    </script>
+</body>
+</html>
